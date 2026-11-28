@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
-    <main className="relative flex min-h-[55svh] flex-1 items-center justify-center overflow-hidden bg-[#F1EAE1] px-4 py-10 sm:px-6 sm:py-14 md:py-20">
+    <main className="relative flex min-h-[55svh] flex-1 items-center justify-center overflow-hidden bg-background px-4 py-10 sm:px-6 sm:py-14 md:py-20">
       {/* Decorative background */}
       <div
         aria-hidden="true"
@@ -22,7 +22,7 @@ export default function NotFound() {
 
       <div className="relative mx-auto w-full max-w-xl text-center">
         {/* Decorative icon */}
-        <div className="mx-auto mb-5 flex size-14 items-center justify-center rounded-full border border-accent/40 bg-secondary/70 text-primary shadow-sm sm:size-16">
+        <div className="mx-auto mb-5 flex size-14 items-center justify-center rounded-full border border-accent/40 bg-card text-primary shadow-sm sm:size-16">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 48 48"
@@ -39,7 +39,7 @@ export default function NotFound() {
             />
             <path
               d="M24 13V38"
-              stroke="#C5A15A"
+              stroke="var(--accent)"
               strokeWidth="1.3"
               strokeLinecap="round"
             />
@@ -73,7 +73,7 @@ export default function NotFound() {
           <div className="mt-6 flex flex-col items-stretch justify-center gap-2.5 sm:flex-row sm:items-center">
             <Link
               href="/"
-              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-6 py-2.5 text-xs font-semibold text-primary-foreground shadow-md shadow-primary/10 transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:text-sm"
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-6 py-2.5 text-xs font-semibold text-primary-foreground shadow-md shadow-primary/10 transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:text-sm"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -94,7 +94,7 @@ export default function NotFound() {
 
             <Link
               href="/services"
-              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-border bg-card px-6 py-2.5 text-xs font-semibold text-foreground transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:text-sm"
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-border bg-card px-6 py-2.5 text-xs font-semibold text-foreground transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:text-sm"
             >
               Explore Services
               <svg

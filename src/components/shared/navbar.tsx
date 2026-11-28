@@ -24,6 +24,7 @@ import { cn } from "@/lib/utils";
 import { authClient } from "@/lib/auth-client";
 import { invalidateAuthToken } from "@/lib/api/api-client";
 import { Button } from "@/components/ui/button";
+import { ThemeToggle } from "@/components/shared/theme-toggle";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -487,6 +488,7 @@ export default function Navbar() {
 
         {/* ================= DESKTOP ACTIONS ================= */}
         <div className="hidden items-center justify-self-end gap-2 md:flex">
+          <ThemeToggle />
           {isPending ? (
             <div className="h-10 w-32 animate-pulse rounded-full bg-muted" />
           ) : user ? (
@@ -602,6 +604,7 @@ export default function Navbar() {
 
         {/* ================= MOBILE ACTIONS ================= */}
         <div className="flex items-center gap-2 md:hidden">
+          <ThemeToggle />
           {isPending ? (
             <div className="size-9 animate-pulse rounded-full bg-muted" />
           ) : user ? (

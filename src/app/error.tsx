@@ -14,21 +14,21 @@ export default function Error({ reset }: ErrorProps) {
   }, []);
 
   return (
-    <main className="relative flex min-h-[55svh] flex-1 items-center justify-center overflow-hidden bg-[#F1EAE1] px-4 py-10 sm:px-6 sm:py-14 md:py-20">
+    <main className="relative flex min-h-[55svh] flex-1 items-center justify-center overflow-hidden bg-background px-4 py-10 sm:px-6 sm:py-14 md:py-20">
       {/* Decorative background */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-20 top-4 size-48 rounded-full border border-primary/10 sm:size-64"
+        className="pointer-events-none absolute -left-20 top-4 size-48 rounded-full border border-primary/15 sm:size-64"
       />
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-20 bottom-4 size-56 rounded-full border border-accent/20 sm:size-72"
+        className="pointer-events-none absolute -right-20 bottom-4 size-56 rounded-full border border-accent/25 sm:size-72"
       />
 
       <div className="relative mx-auto w-full max-w-xl text-center">
         {/* Decorative icon */}
-        <div className="mx-auto mb-5 flex size-14 items-center justify-center rounded-full border border-accent/40 bg-secondary/70 text-primary shadow-sm sm:size-16">
+        <div className="mx-auto mb-5 flex size-14 items-center justify-center rounded-full border border-accent/40 bg-card text-primary shadow-sm sm:size-16">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 48 48"
@@ -45,27 +45,27 @@ export default function Error({ reset }: ErrorProps) {
             />
             <path
               d="M24 19V28"
-              stroke="#C5A15A"
+              stroke="var(--accent)"
               strokeWidth="2"
               strokeLinecap="round"
             />
-            <circle cx="24" cy="34" r="1.2" fill="#C5A15A" />
+            <circle cx="24" cy="34" r="1.2" fill="var(--accent)" />
           </svg>
         </div>
 
         {/* Error code */}
-        <p className="font-heading text-[clamp(5rem,18vw,8rem)] font-semibold leading-[0.8] tracking-tight text-primary/15">
+        <p className="font-heading text-[clamp(5rem,18vw,8rem)] font-semibold leading-[0.8] tracking-tight text-primary/20">
           Oops!
         </p>
 
         {/* Main content */}
         <div className="relative -mt-1 sm:-mt-2">
-          <h1 className="text-2xl font-semibold leading-tight tracking-tight text-foreground sm:text-3xl md:text-4xl">
+          <h1 className="font-heading text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-4xl md:text-5xl">
             Something Went
             <span className="block italic text-primary">Wrong.</span>
           </h1>
 
-          <p className="mx-auto mt-3 max-w-sm text-xs leading-6 text-muted-foreground sm:text-sm">
+          <p className="mx-auto mt-3 max-w-sm text-sm leading-6 text-muted-foreground">
             Something unexpected happened. Please try again. Your perfect
             wedding journey is just a step away.
           </p>
@@ -75,7 +75,7 @@ export default function Error({ reset }: ErrorProps) {
             <button
               type="button"
               onClick={reset}
-              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-6 py-2.5 text-xs font-semibold text-primary-foreground shadow-md shadow-primary/10 transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:text-sm"
+              className="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full bg-primary px-6 py-2.5 text-xs font-semibold text-primary-foreground shadow-md shadow-primary/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:text-sm"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -98,7 +98,7 @@ export default function Error({ reset }: ErrorProps) {
 
             <Link
               href="/"
-              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-border bg-card px-6 py-2.5 text-xs font-semibold text-foreground transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:text-sm"
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-border bg-card px-6 py-2.5 text-xs font-semibold text-foreground transition-all duration-300 hover:-translate-y-0.5 hover:border-accent/60 hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:text-sm"
             >
               Back to Home
               <svg
@@ -119,11 +119,9 @@ export default function Error({ reset }: ErrorProps) {
 
           {/* Footer note */}
           <div className="mt-7 flex items-center justify-center gap-3">
-            <span className="h-px w-6 bg-accent/50" />
             <p className="text-[10px] tracking-wide text-muted-foreground sm:text-xs">
               We are here to make your day special
             </p>
-            <span className="h-px w-6 bg-accent/50" />
           </div>
         </div>
       </div>

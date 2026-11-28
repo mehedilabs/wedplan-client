@@ -6,6 +6,7 @@ import Navbar from "@/components/shared/navbar";
 import { Toaster } from "@/components/ui/toast";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Footer from "@/components/shared/footer";
+import { ThemeProvider } from "@/components/theme-provider";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -32,16 +33,24 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       data-scroll-behavior="smooth"
       className={`${cormorant.variable} ${dmSans.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
       <body className="flex min-h-full flex-col">
-        <Suspense fallback={null}>
-          <TooltipProvider>
-            <Navbar />
-            {children}
-            <Footer />
-            <Toaster />
-          </TooltipProvider>
-        </Suspense>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="light"
+          enableSystem={false}
+          disableTransitionOnChange
+        >
+          <Suspense fallback={null}>
+            <TooltipProvider>
+              <Navbar />
+              {children}
+              <Footer />
+              <Toaster />
+            </TooltipProvider>
+          </Suspense>
+        </ThemeProvider>
       </body>
     </html>
   );

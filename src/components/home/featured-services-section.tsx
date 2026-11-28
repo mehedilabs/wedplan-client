@@ -122,7 +122,7 @@ export default async function FeaturedServicesSection() {
 
             <Link
               href="/signup"
-              className="group inline-flex shrink-0 items-center gap-3 rounded-full bg-accent px-8 py-4 text-sm font-semibold text-accent-foreground shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl"
+              className="group inline-flex shrink-0 items-center gap-3 rounded-full bg-accent px-8 py-4 text-sm font-semibold text-black shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl"
             >
               Join as a Vendor
               <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" />

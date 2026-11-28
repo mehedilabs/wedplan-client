@@ -54,18 +54,17 @@ export default function ServiceCard({ service }: ServiceCardProps) {
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/20" />
 
           {/* Category: top left */}
-          <span className="absolute left-3 top-3 max-w-[55%] truncate rounded-full border border-white/30 bg-card/90 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-primary shadow-sm backdrop-blur-md">
+          <span className="absolute left-2 top-2 max-w-[calc(100%-1rem)] rounded-full border border-white/30 bg-card/90 px-2 py-1 text-[9px] font-semibold uppercase tracking-wider text-primary shadow-sm backdrop-blur-md sm:left-3 sm:top-3 sm:max-w-[80%] sm:px-3.5 sm:py-1.5 sm:text-[11px]">
             {service.category}
           </span>
 
           {/* Premium badge: top right */}
           {isPremium && (
-            <span className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full border border-white/40 bg-gradient-to-r from-accent via-[#E6C77E] to-accent px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-accent-foreground shadow-lg shadow-black/25">
-              <Crown className="size-3.5" />
+            <span className="absolute right-2 top-2 inline-flex items-center gap-1 rounded-full border border-white/40 bg-gradient-to-r from-accent via-[#E6C77E] to-accent px-2 py-1 text-[9px] font-bold uppercase tracking-wider text-black shadow-lg shadow-black/25 sm:right-3 sm:top-3 sm:gap-1.5 sm:px-3 sm:py-1.5 sm:text-[11px]">
+              <Crown className="size-3 sm:size-3.5" />
               Premium
             </span>
           )}
-
           {/* Image count: bottom right */}
           {imageCount > 1 && (
             <span className="absolute bottom-3 right-3 flex items-center gap-1.5 rounded-full bg-black/50 px-2.5 py-1.5 text-xs font-medium text-white backdrop-blur-md">
@@ -75,11 +74,11 @@ export default function ServiceCard({ service }: ServiceCardProps) {
           )}
 
           {/* Floating price: bottom left */}
-          <div className="absolute bottom-3 left-3 rounded-2xl bg-primary px-4 py-2 text-primary-foreground shadow-lg shadow-black/25">
-            <p className="text-[10px] font-medium uppercase leading-none tracking-wider text-primary-foreground/70">
+          <div className="absolute bottom-2 left-2 rounded-xl bg-primary px-3 py-1.5 text-primary-foreground shadow-lg shadow-black/25 sm:bottom-3 sm:left-3 sm:rounded-2xl sm:px-4 sm:py-2">
+            <p className="text-[8px] font-medium uppercase leading-none tracking-wider text-primary-foreground/70 sm:text-[10px]">
               Starting from
             </p>
-            <p className="mt-1 text-lg font-bold leading-none">
+            <p className="mt-1 text-sm font-bold leading-none sm:text-lg">
               ${service.price.toLocaleString("en-BD")}
             </p>
           </div>
@@ -87,19 +86,14 @@ export default function ServiceCard({ service }: ServiceCardProps) {
 
         {/* ---------- Content ---------- */}
         <div className="flex flex-1 flex-col px-2.5 pb-2 pt-5">
-          <h3 className="line-clamp-1 font-heading text-2xl font-semibold leading-tight text-foreground transition-colors duration-300 group-hover:text-primary">
+          <h3 className="whitespace-nowrap font-heading text-base font-semibold leading-tight text-foreground transition-colors duration-300 group-hover:text-primary sm:text-2xl">
             {service.serviceName}
           </h3>
-
           <span className="mt-2 h-[2px] w-10 rounded-full bg-gradient-to-r from-accent to-transparent transition-all duration-500 group-hover:w-20" />
 
-          <p className="mt-3 flex items-center gap-1.5 text-sm text-muted-foreground">
+          <p className="mt-3 flex items-center gap-1.5 pb-3 text-sm text-muted-foreground">
             <MapPin className="size-3.5 shrink-0 text-accent" />
             <span className="truncate">{service.location}</span>
-          </p>
-
-          <p className="mt-2.5 line-clamp-2 min-h-12 text-sm leading-6 text-muted-foreground">
-            {service.description}
           </p>
 
           {/* ---------- Footer: vendor + arrow ---------- */}
@@ -129,7 +123,7 @@ export default function ServiceCard({ service }: ServiceCardProps) {
 
                 {isPremium && (
                   <span className="absolute -right-1 -top-1 flex size-5 items-center justify-center rounded-full border-2 border-card bg-accent text-accent-foreground shadow-sm">
-                    <Crown className="size-2.5" />
+                    <Crown className="size-2.5 text-black" />
                   </span>
                 )}
               </span>

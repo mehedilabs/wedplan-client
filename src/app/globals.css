@@ -3,7 +3,7 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-@custom-variant dark (&:is(.dark *));
+@custom-variant dark (&:is(.dark, .dark *));
 
 @theme inline {
   --font-heading: var(--font-cormorant);
@@ -107,52 +107,60 @@
   --sidebar-ring: #A66D7B;
 }
 
+
 .dark {
   color-scheme: dark;
 
-  --background: #211B1D;
-  --foreground: #F8F3ED;
+  /* Main surfaces: obsidian black */
+  --background: #0D0A0B;
+  --foreground: #F4ECE4;
 
-  --card: #2C2427;
-  --card-foreground: #F8F3ED;
+  --card: #171112;
+  --card-foreground: #F4ECE4;
 
-  --popover: #2C2427;
-  --popover-foreground: #F8F3ED;
+  --popover: #1E1618;
+  --popover-foreground: #F4ECE4;
 
-  --primary: #C58A9A;
-  --primary-foreground: #241A1E;
+  /* Burgundy primary: কালোর উপর ঝলমলে rose-crimson */
+  --primary: #CF5A78;
+  --primary-foreground: #FFF9F6;
 
-  --secondary: #3A3033;
-  --secondary-foreground: #F8F3ED;
+  /* Secondary surfaces */
+  --secondary: #231A1D;
+  --secondary-foreground: #F4ECE4;
 
-  --muted: #393033;
-  --muted-foreground: #BDB0B3;
+  --muted: #1A1315;
+  --muted-foreground: #A8979C;
 
-  --accent: #C5A15A;
-  --accent-foreground: #211B1D;
+  /* Champagne gold */
+  --accent: #E8C06C;
+  --accent-foreground: #F4ECE4;
 
-  --destructive: #E07878;
+  /* States */
+  --destructive: #F0777F;
 
-  --border: #493B40;
-  --input: #493B40;
-  --ring: #C58A9A;
+  /* Borders and focus */
+  --border: #2E2226;
+  --input: #382A2F;
+  --ring: #DC7F98;
 
-  --chart-1: #C58A9A;
-  --chart-2: #C5A15A;
-  --chart-3: #A7A08D;
-  --chart-4: #B98273;
-  --chart-5: #8C6970;
+  /* Charts */
+  --chart-1: #DC7F98;
+  --chart-2: #E8C06C;
+  --chart-3: #B9AB95;
+  --chart-4: #D99A88;
+  --chart-5: #A87A8A;
 
-  --sidebar: #2C2427;
-  --sidebar-foreground: #F8F3ED;
-  --sidebar-primary: #C58A9A;
-  --sidebar-primary-foreground: #211B1D;
-  --sidebar-accent: #393033;
-  --sidebar-accent-foreground: #F8F3ED;
-  --sidebar-border: #493B40;
-  --sidebar-ring: #C58A9A;
+  /* Sidebar: main page-এর সাথে exactly same */
+  --sidebar: #0D0A0B;
+  --sidebar-foreground: #F4ECE4;
+  --sidebar-primary: #CF5A78;
+  --sidebar-primary-foreground: #FFF9F6;
+  --sidebar-accent: #1E1618;
+  --sidebar-accent-foreground: #F4ECE4;
+  --sidebar-border: #2E2226;
+  --sidebar-ring: #DC7F98;
 }
-
 @layer base {
   * {
     @apply border-border outline-ring/50;

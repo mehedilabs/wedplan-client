@@ -204,13 +204,15 @@ export default function ServiceDetails({ service }: ServiceDetailsProps) {
 
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/25 via-transparent to-black/15" />
 
-                <span className="absolute left-3 top-3 max-w-[55%] truncate rounded-full border border-white/30 bg-card/90 px-3 py-1 text-[11px] font-semibold text-primary shadow-md backdrop-blur-md">
+                {/* Category */}
+                <span className="absolute left-2 top-2 max-w-[65%] truncate rounded-full border border-white/30 bg-card/90 px-2 py-1 text-[9px] font-semibold text-primary shadow-md backdrop-blur-md sm:left-3 sm:top-3 sm:max-w-[55%] sm:px-3 sm:py-1.5 sm:text-[11px]">
                   {service.category}
                 </span>
 
+                {/* Premium Badge */}
                 {isPremium && (
-                  <span className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full border border-white/40 bg-gradient-to-r from-accent via-[#E6C77E] to-accent px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-accent-foreground shadow-lg shadow-black/25">
-                    <Crown className="size-3.5" />
+                  <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded-full border border-white/40 bg-gradient-to-r from-accent via-[#E6C77E] to-accent px-2 py-1 text-[9px] font-bold uppercase tracking-wider text-black shadow-lg shadow-black/25 sm:bottom-auto sm:right-3 sm:top-3 sm:gap-1.5 sm:px-3 sm:py-1.5 sm:text-[11px]">
+                    <Crown className="size-3 sm:size-3.5" />
                     Premium Vendor
                   </span>
                 )}
@@ -327,7 +329,7 @@ export default function ServiceDetails({ service }: ServiceDetailsProps) {
 
                     {isPremium && (
                       <span className="absolute -right-1 -top-1 flex size-5 items-center justify-center rounded-full border-2 border-card bg-accent text-accent-foreground shadow-sm">
-                        <Crown className="size-2.5" />
+                        <Crown className="size-2.5 text-black" />
                       </span>
                     )}
                   </span>
@@ -339,7 +341,7 @@ export default function ServiceDetails({ service }: ServiceDetailsProps) {
                       </p>
 
                       {isPremium && (
-                        <span className="inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-accent via-[#E6C77E] to-accent px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-accent-foreground">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-accent via-[#E6C77E] to-accent px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-black">
                           <Crown className="size-3" />
                           Premium
                         </span>
